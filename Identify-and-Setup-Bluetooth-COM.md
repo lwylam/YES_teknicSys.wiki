@@ -27,7 +27,7 @@ char NanoComPortName[] = "\\\\.\\COM23"; // Name of the arduino Serial port(May 
 Occasionally the bluetooth connection is lost, especially after restarting the program but not the gripper power. In this situation, simply open the case of the EE and press the reset button on the Arduino board.
 
 If it is observed that
-* rotation command sent without gripper rotatiing
+* rotation command sent without gripper rotating
 * open/close gripper command sent, yet respond message shows reading value of 0.0
 * power supply is on but gripper rotation is not locked
 
