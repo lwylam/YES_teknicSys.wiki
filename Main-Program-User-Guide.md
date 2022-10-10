@@ -34,7 +34,7 @@ h - Move to Home
 - __WARNING!__ This command runs the motors __without__ trajectory planning. Use this command only when the robot is near home position and to make sure all motors are at the "zero position".
 
 8 - Manually adjust cable lengths
-- This command is used to adjust a motor individually. The sub-menu is accessed by first enter the motor ID (ie. 0 to 7), then "enter".
+- This command is used to adjust a motor individually. The sub-menu is accessed by first enter the motor ID (ie. 0 to 7), then ENTER.
 - 'a' and 'd' for increase and decrease the cable length respectively.
 - 'i' for reading the motor counter
 - 'h' for going to the motor counter zero, ie. homing. This can be used to restore the cable robot to home position after crash, motor to motor, as long as the motors' power is never cut off during crash.
@@ -42,7 +42,7 @@ h - Move to Home
 - any other keys to deselect the current motor. Numbers can then be entered to select another motor.
 
 l - Linear rail motions **(Currently not implemented)**
-- This command is used to adjust the linear rails individually. The sub-menu is accessed by first enter the rail ID (ie. 0 to 3), then "enter".
+- This command is used to adjust the linear rails individually. The sub-menu is accessed by first enter the rail ID (ie. 0 to 3), then ENTER.
 - 'a' and 'd' for increase and decrease the cable length respectively.
 - 'i' for reading the motor counter
 - 'h' for going to the motor counter zero, ie. homing.
