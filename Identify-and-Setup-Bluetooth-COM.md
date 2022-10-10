@@ -15,7 +15,7 @@ Further details can be found in the section _Controlling Arduino Using a Laptop 
 ### Setup COM Port in the Program
 1. In _teknicsys.cpp_, inside `main()`, look for the following section.
 ```
-// Local varia)bles for COM port communication
+// Local variables for COM port communication
 HANDLE hComm, nanoComm; // Handle to the Serial port, https://github.com/xanthium-enterprises/Serial-Programming-Win32API-C
 char ComPortName[] = "\\\\.\\COM9"; // Name of the arduino Serial port(May Change) to be opened,
 char NanoComPortName[] = "\\\\.\\COM23"; // Name of the arduino Serial port(May Change) to be opened,
