@@ -5,8 +5,8 @@ Check the followings:
 * if _model.json_ is available and valid (Please find the file definition at **link**)
 * if the EE gripper is powered, COM port is correct in the program
 * if the nano Arduino for linear rail brakes is connected, COM port is correct in the program
-* if _Trial_2_ is opened and in running status (ie. ADS is openned)
-* if the Teknic motors are connected (Can check if ClearView can find all motors, but do remeber to close this program before running _teknicsys.exe_)
+* if _ASD-A2-E_trial2_ is opened and in running status (ie. ADS is opened)
+* if the Teknic motors are connected (Can check if ClearView can find all motors, but do remember to close this program before running _teknicsys.exe_)
 
 ### Start the Cmd Program
 Open any cmd (personal preference on _Developer Command Prompt for VS_) in the same location as the _teknicsys.exe_, ie. the _YES_teknicSys_ folder. Type `teknicsys.exe` then ENTER. The program should start reading the _model.json_, establish communications with the gripper and linear rails and brakes, and search of the Teknic motors. Upon success, the program should read
@@ -16,10 +16,10 @@ Open any cmd (personal preference on _Developer Command Prompt for VS_) in the s
 with a list of possible actions. This indicates the program is ready for next section of operations. If not, please read the error prompts and fix it accordingly.
 
 ### Initialization
-Type in the corresponding letter for an intented operation.
+Type in the corresponding letter for an intended operation.
 
 t - Tighten cables with Torque mode
-- The reference torgue percentage is set in "targetTorque" in _model.json_. Note that -ve implies a tightening direction.
+- The reference torque percentage is set in "targetTorque" in _model.json_. Note that -ve implies a tightening direction.
 - Each of the 8 motors will run at velocity mode until the desired torque is reached. Motors will run at reversed velocity if measured torque is too large.
 - Recommended to type in "ttttttttttttttttttttttt" (ie. lots of "t"-s) so that all the motors will loop through the process until the cables are tightened enough.
 - Run this command to tighten all cables evenly (for multiple times).
@@ -76,7 +76,7 @@ n - Move on to Next section
 
 ### Operation mode
 t - Read from _bricks.csv_ file and run brick placing trajectory
-- Every brick position is defined per line in _bricks.csv_, for example as `7.3 6.2 -3.5070 -0.0344 0`. The first 3 numbers are the xyz position of the brick, where -3.507 is at groud level. The fourth number is the yaw (z-rotation) of the EE in radian. The last number is the brick rotation in degree, where positive x axis is 0°.
+- Every brick position is defined per line in _bricks.csv_, for example as `7.3 6.2 -3.5070 -0.0344 0`. The first 3 numbers are the xyz position of the brick, where -3.507 is at ground level. The fourth number is the yaw (z-rotation) of the EE in radian. The last number is the brick rotation in degree, where positive x axis is 0°.
 - If possible, simulate the yaw angle for all brick positions so as to improve the CDPR workspace and performance.
 - A "dry run" without brick can be run to check if the brick pick-up position and brick placing height is desirable. Updates in __model.json_ can be made for `"brickPickUp"` and `"endEffOffset"` if needed. Please return to previous section with "r" command and update the model parameters with "j" command. (Please refer to details above.)
 - __IMPORTANT!__ System emergency stop is implemented. Trajectory will pause upon any keyboard keys hit. A confirmation question will appear, so you can decide whether to resume or abort the trajectory.
@@ -112,14 +112,14 @@ i - Info: show menu
 r - Return to previous section
 - Use this command for returning to the initialization section.
 
-n - Prepare to disable motors and exit programme
-- Move on to the next section of the programme, which is to prepare for shut down.
+n - Prepare to disable motors and exit program
+- Move on to the next section of the program, which is to prepare for shut down.
 
-### Correctly quitting the programme
+### Correctly quitting the program
 Upon coming to this point of the program, the current position will be saved in _lastPos.txt_. The EE gripper will return to 0° position.
 If you are to cut off the power supply afterwards, please home the robot first, because the internal counts of the motors will be lost. Please also wait till the program reads `Teknic motors are disabled` before switching off the Bluetooth power supply so that the last position of gripper is saved.
 
-If you have not safely come to this part of the programme, then the programme has probably crashed.....
-But hope that you can find a way to recover the robot / system from the functions in the initialization section when you restart the programme. Good luck ;)
+If you have not safely come to this part of the program, then the program has probably crashed.....
+But hope that you can find a way to recover the robot / system from the functions in the initialization section when you restart the program. Good luck ;)
 
-_Last updated 10/10/2022_
+_Last updated 11/10/2022_
