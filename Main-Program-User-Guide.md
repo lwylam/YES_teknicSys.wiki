@@ -95,13 +95,14 @@ m - Manual input using w,a,s,d,r,f
 p - Read from _traj.csv_ file for point-to-point trajectory
 - Define the trajectory in the form of 6 DoF pose and time in ms a line (eg. `7.3, 6.2, -2.7, 0, 0, -0.0344, 350`).
 - Save the file before running the "p" command.
-- __IMPORTANT!__ System emergency stop is implemented. (Further details please refer to 't' command above)
+- __IMPORTANT!__ System emergency stop is implemented. (Further details please refer to "t" command above)
 
 e - Read from _extern.csv_ file for step-to-step trajectory
 - Define the trajectory in the form of 6 DoF pose in a line (eg. `7.3, 6.2, -1.7, 0, 0, -0.0344`).
 - Save the file before running the "e" command.
 - Every line of the trajectory will be run at approximate the system frequency defined in global const `MILLIS_TO_NEXT_FRAME`. Default frequency is 1000/20 = 50 Hz.
-- __IMPORTANT!__ System emergency stop is implemented. (Further details please refer to 't' command above)
+- __IMPORTANT!__ System emergency stop is implemented. (Further details please refer to "t" command above)
+- Please find more details at [Run External Trajectory Point Steps](https://github.com/lwylam/YES_teknicSys/wiki/Run-External-Trajectory-Point-Steps)
 
 q - Request the current torque readings
 - Use this command for reading the measured torque in percentage for each Teknic motor.
@@ -110,7 +111,7 @@ i - Info: show menu
 - Use this command for showing the menu of the operation section.
 
 r - Return to previous section
-- Use this command for returning to the initialization section. Since the menu of the previous section will not show upon using this 'r' command, one can use the 'i' command to check whether the program has successfully returned to the initialization section.
+- Use this command for returning to the initialization section. Since the menu of the previous section will not show upon using this "r" command, one can use the "i" command to check whether the program has successfully returned to the initialization section.
 
 n - Prepare to disable motors and exit program
 - Move on to the next section of the program, which is to prepare for shut down.
