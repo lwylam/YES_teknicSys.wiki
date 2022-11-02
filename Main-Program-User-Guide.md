@@ -2,9 +2,9 @@ The _teknicsys.exe_ is a cmd program that controls the YES CDPR. Should there be
 
 ### Before Running the Program
 Check the followings:
-* if _model.json_ is available and valid (Please find the file definition at **link**)
-* if the EE gripper is powered, COM port is correct in the program
-* if the nano Arduino for linear rail brakes is connected, COM port is correct in the program
+* if _model.json_ is available and valid (Please find the file definition at [Define model.json](https://github.com/lwylam/YES_teknicSys/wiki/Define-model.json))
+* if the EE gripper is powered, and if COM port no. is correct in the program
+* if the nano Arduino for linear rail brakes is connected,and if COM port no. is correct in the program
 * if _ASD-A2-E_trial2_ is opened and in running status (ie. ADS is opened)
 * if the Teknic motors are connected (Can check if ClearView can find all motors, but do remember to close this program before running _teknicsys.exe_)
 
@@ -110,7 +110,7 @@ i - Info: show menu
 - Use this command for showing the menu of the operation section.
 
 r - Return to previous section
-- Use this command for returning to the initialization section.
+- Use this command for returning to the initialization section. Since the menu of the previous section will not show upon using this 'r' command, one can use the 'i' command to check whether the program has successfully returned to the initialization section.
 
 n - Prepare to disable motors and exit program
 - Move on to the next section of the program, which is to prepare for shut down.
@@ -122,4 +122,4 @@ If you are to cut off the power supply afterwards, please home the robot first, 
 If you have not safely come to this part of the program, then the program has probably crashed.....
 But hope that you can find a way to recover the robot / system from the functions in the initialization section when you restart the program. Good luck ;)
 
-_Last updated 11/10/2022_
+_Last updated 02/11/2022_
